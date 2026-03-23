@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: #d8d2c2;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  min-height: 100vh;
+  background: #cfc7b8;
+}
+
+/* TOPO */
+.top {
+  background: linear-gradient(180deg, #b27455, #a9654a);
+  text-align: center;
+  padding: 60px 20px 40px;
+  color: #e9e1d2;
+  border-radius: 0 0 50px 50px;
+}
+
+.logo {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.top h1 {
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.top p {
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-top: 10px;
+}
+
+/* BOTÕES */
+.buttons {
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: linear-gradient(135deg, #b27455, #a9654a);
+  padding: 18px 20px;
+  border-radius: 50px;
+
+  color: #f3ede3;
+  font-size: 20px;
+  text-decoration: none;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+  transition: all 0.25s ease;
+}
+
+/* ÍCONE */
+.icon {
+  width: 50px;
+  height: 50px;
+  background: #e9e1d2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon img {
+  width: 24px;
+}
+
+/* HOVER */
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* CLICK */
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  color: #a9654a;
+  font-size: 22px;
+  margin-top: 20px;
+}
